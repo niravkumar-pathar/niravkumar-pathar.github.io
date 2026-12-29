@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niravkumar Pathar — Cyber Security Graduate &amp; Penetration Tester</title>
+  <meta name="description" content="Portfolio of Niravkumar Pathar — Cyber Security graduate, penetration tester, and ethical hacking enthusiast focused on offensive security, OWASP Top 10, and defensive hardening." />
+  <meta name="keywords" content="Niravkumar Pathar, Cyber Security, Penetration Testing, Ethical Hacking, OWASP, CTF, TryHackMe, Hack The Box, CryptoShield-AI" />
+  <meta name="author" content="Niravkumar Pathar" />
+  <meta name="theme-color" content="#070b12" />
+
+  <!-- Open Graph / LinkedIn preview metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Niravkumar Pathar — Cyber Security Portfolio" />
+  <meta property="og:description" content="Cyber Security Graduate | Penetration Tester &amp; Ethical Hacking Enthusiast. Explore hands-on security projects, tools, and CTF experience." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Niravkumar Pathar — Cyber Security Portfolio" />
+  <meta name="twitter:description" content="Cyber Security Graduate | Penetration Tester &amp; Ethical Hacking Enthusiast." />
+
+  <!-- Inline SVG Shield Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b12'/%3E%3Cpath d='M32 10L50 18v14c0 11.4-7.7 21.6-18 24.5C21.7 53.6 14 43.4 14 32V18l18-8z' fill='none' stroke='%2310b981' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M24 32l5.5 5.5L40 27' fill='none' stroke='%2322d3ee' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient subtle network grid canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="Niravkumar Pathar Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">nirav<span class="accent">.sec</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Hire / Connect</a>
+
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to entry-level cyber security roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="gradient-text">Niravkumar Pathar</span>
+          </h1>
+
+          <p class="hero-headline">
+            Cyber Security Graduate <span class="pipe">|</span> Penetration Tester &amp; Ethical Hacking Enthusiast
+          </p>
+
+          <p class="hero-lead">
+            I break down complex security flaws through hands-on labs, Capture the Flag (CTF) challenges, and penetration testing projects—turning offensive insight into stronger defenses.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/sudo-123" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>github.com/sudo-123</span>
+            </a>
+            <a href="https://www.linkedin.com/in/niravkumar-pathar-822a20222" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <div class="hero-terminal reveal" aria-label="Interactive portfolio terminal">
+          <div class="terminal-window">
+            <div class="terminal-bar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">nirav@kali:~</span>
+              <span class="terminal-badge">zsh</span>
+            </div>
+
+            <div class="terminal-body" id="terminal-output" role="log" aria-live="polite">
+              <div class="term-entry">
+                <div class="term-line"><span class="prompt">┌──(nirav㉿sec)-[~]</span></div>
+                <div class="term-line"><span class="prompt">└─$</span> <span class="cmd">whoami</span></div>
+                <div class="term-out">Niravkumar Pathar — Cyber Security Graduate &amp; Offensive Security Enthusiast</div>
+              </div>
+              <div class="term-entry">
+                <div class="term-line"><span class="prompt">└─$</span> <span class="cmd">cat focus.txt</span></div>
+                <div class="term-out">Penetration Testing · OWASP Top 10 · Network Security · CTF Labs</div>
+              </div>
+              <div class="term-entry">
+                <div class="term-line"><span class="prompt">└─$</span> <span class="cmd">ls ./projects</span></div>
+                <div class="term-out term-cyan">CryptoShield-AI/ &nbsp; Library-Management-System/ &nbsp; novatech-premium/</div>
+              </div>
+              <div class="term-entry">
+                <div class="term-out term-muted">Type <span class="term-accent">help</span> or click a command below to inspect this profile.</div>
+              </div>
+            </div>
+
+            <form class="terminal-input-row" id="terminal-form" autocomplete="off">
+              <label for="terminal-input" class="prompt sr-only-label">└─$</label>
+              <input
+                type="text"
+                id="terminal-input"
+                placeholder="type 'help', 'skills', 'projects', 'contact'..."
+                spellcheck="false"
+                aria-label="Terminal command input"
+              />
+            </form>
+
+            <div class="terminal-chips" aria-label="Quick terminal commands">
+              <button type="button" class="term-chip" data-cmd="help">help</button>
+              <button type="button" class="term-chip" data-cmd="about">about</button>
+              <button type="button" class="term-chip" data-cmd="skills">skills</button>
+              <button type="button" class="term-chip" data-cmd="projects">projects</button>
+              <button type="button" class="term-chip" data-cmd="edu">edu</button>
+              <button type="button" class="term-chip" data-cmd="contact">contact</button>
+              <button type="button" class="term-chip" data-cmd="clear">clear</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / ABOUT</span>
+          <h2 class="section-title">Securing systems by thinking like an attacker</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy card reveal">
+            <p class="about-text">
+              Hi, I’m <strong>Niravkumar Pathar</strong>—a Cyber Security graduate and ethical hacking enthusiast focused on identifying and fixing system vulnerabilities.
+            </p>
+            <p class="about-text">
+              Through hands-on labs, Capture the Flag (CTF) challenges, and penetration testing projects, I enjoy breaking down complex security flaws to build stronger defenses. Currently, I’m sharpening my offensive security skills and seeking entry-level opportunities to help secure digital infrastructures.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Recon &amp; Enumeration</h3>
+                  <p>Mapping attack surfaces, ports, services, and application logic.</p>
+                </div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m13 2-2 10h9L11 22l2-10H4l9-10z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Vulnerability Testing</h3>
+                  <p>Validating OWASP Top 10 and network weaknesses responsibly.</p>
+                </div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Defensive Hardening</h3>
+                  <p>Translating findings into clear fixes that reduce real-world risk.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="profile-card card reveal" aria-label="Profile snapshot">
+            <div class="profile-avatar">
+              <img src="assets/profile.jpg" alt="Niravkumar Pathar" loading="eager" />
+            </div>
+            <h3 class="profile-name">Niravkumar Pathar</h3>
+            <p class="profile-role">Cyber Security Graduate</p>
+
+            <dl class="profile-meta">
+              <div>
+                <dt>Degree</dt>
+                <dd>Bsc.IT(HONS) Cyber Security</dd>
+              </div>
+              <div>
+                <dt>University</dt>
+                <dd>Parul University</dd>
+              </div>
+              <div>
+                <dt>Graduation</dt>
+                <dd>2027</dd>
+              </div>
+              <div>
+                <dt>Primary Focus</dt>
+                <dd>Offensive Security &amp; VAPT</dd>
+              </div>
+              <div>
+                <dt>Labs &amp; CTFs</dt>
+                <dd>TryHackMe · Hack The Box</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:niravpathar5@gmail.com">niravpathar5@gmail.com</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / ARSENAL</span>
+          <h2 class="section-title">Skills &amp; Security Tooling</h2>
+          <p class="section-subtitle">Tools, domains, scripting languages, and lab environments I work with daily.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="tools">Security Tools</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="domains">Domains</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="code">Programming &amp; Scripting</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="platforms">Platforms</button>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card reveal" data-category="tools">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Security Tools</h3>
+                <span class="skill-count">8 tools</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Kali Linux</li>
+              <li class="tag">Nmap</li>
+              <li class="tag">Burp Suite</li>
+              <li class="tag">Metasploit</li>
+              <li class="tag">Wireshark</li>
+              <li class="tag">OWASP ZAP</li>
+              <li class="tag">Nikto</li>
+              <li class="tag">John the Ripper</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal" data-category="domains">
+            <div class="skill-head">
+              <div class="skill-icon cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M12 8v4M12 16h.01"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Domains</h3>
+                <span class="skill-count">4 focus areas</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Penetration Testing</li>
+              <li class="tag">Vulnerability Assessment</li>
+              <li class="tag">Web App Security (OWASP Top 10)</li>
+              <li class="tag">Network Security</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal" data-category="code">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Programming &amp; Scripting</h3>
+                <span class="skill-count">4 languages</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">Bash</li>
+              <li class="tag">SQL</li>
+              <li class="tag">HTML / JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal" data-category="platforms">
+            <div class="skill-head">
+              <div class="skill-icon cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2"/>
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2"/>
+                  <line x1="6" x2="6.01" y1="6" y2="6"/>
+                  <line x1="6" x2="6.01" y1="18" y2="18"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Platforms</h3>
+                <span class="skill-count">3 environments</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">TryHackMe</li>
+              <li class="tag">Hack The Box</li>
+              <li class="tag">VirtualBox / VMware</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / PROJECTS</span>
+          <h2 class="section-title">Featured GitHub Work</h2>
+          <p class="section-subtitle">Selected security and web engineering repositories from <a href="https://github.com/sudo-123" target="_blank" rel="noopener noreferrer" class="inline-link">@sudo-123</a>.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Featured -->
+          <article class="project-card card project-featured reveal">
+            <div class="project-top">
+              <span class="project-badge">Featured · Security</span>
+              <a href="https://github.com/sudo-123/CryptoShield-AI" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Open CryptoShield-AI on GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="project-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </div>
+
+            <h3 class="project-title">CryptoShield-AI</h3>
+            <p class="project-desc">
+              An AI-assisted tool that checks cryptographic security and post-quantum readiness while exporting CycloneDX CBOM files.
+            </p>
+
+            <ul class="stack-list">
+              <li>Python</li>
+              <li>CycloneDX CBOM</li>
+              <li>Post-Quantum Security</li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="cryptoshield">
+                View Details
+              </button>
+              <a href="https://github.com/sudo-123/CryptoShield-AI" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                GitHub Repo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card reveal">
+            <div class="project-top">
+              <span class="project-badge badge-neutral">Full-Stack Web</span>
+              <a href="https://github.com/sudo-123/Library-Management-System" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Open Library-Management-System on GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="project-icon cyan" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>
+              </svg>
+            </div>
+
+            <h3 class="project-title">Library-Management-System</h3>
+            <p class="project-desc">
+              A web application built to manage library records and database operations.
+            </p>
+
+            <ul class="stack-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>PHP</li>
+              <li>MySQL</li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="library">
+                View Details
+              </button>
+              <a href="https://github.com/sudo-123/Library-Management-System" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                GitHub Repo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card reveal">
+            <div class="project-top">
+              <span class="project-badge badge-neutral">Frontend &amp; SEO</span>
+              <a href="https://github.com/sudo-123/novatech-premium" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Open novatech-premium on GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="project-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+
+            <h3 class="project-title">novatech-premium</h3>
+            <p class="project-desc">
+              An electronics store website featuring structured data, sitemaps, and a built-in SEO audit tool.
+            </p>
+
+            <ul class="stack-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="novatech">
+                View Details
+              </button>
+              <a href="https://github.com/sudo-123/novatech-premium" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                GitHub Repo
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-github reveal">
+          <a href="https://github.com/sudo-123?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>View all repositories on GitHub</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Hands-on Practice -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / EDUCATION</span>
+          <h2 class="section-title">Academic Foundation &amp; Lab Practice</h2>
+        </div>
+
+        <div class="edu-layout">
+          <div class="timeline">
+            <article class="timeline-item card reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="timeline-meta">
+                  <span class="timeline-date">2027</span>
+                  <span class="timeline-type">Undergraduate Degree</span>
+                </div>
+                <h3>Bsc.IT(HONS) Cyber Security</h3>
+                <p class="timeline-org">Parul University</p>
+                <p class="timeline-desc">
+                  Honors degree focused on cyber security fundamentals, network defense, web application security, database management, and ethical hacking methodologies.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item card reveal">
+              <div class="timeline-marker marker-cyan" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Ongoing</span>
+                  <span class="timeline-type">Hands-on Training</span>
+                </div>
+                <h3>Offensive Security Labs &amp; CTF Practice</h3>
+                <p class="timeline-org">TryHackMe · Hack The Box · Home Labs (VirtualBox / VMware)</p>
+                <p class="timeline-desc">
+                  Continuously practicing enumeration, privilege escalation, OWASP Top 10 exploitation, packet analysis, and vulnerability reporting in isolated virtual lab environments.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <figure class="photo-spotlight card reveal">
+            <div class="photo-frame">
+              <img src="assets/profile-apcsip.jpg" alt="Niravkumar Pathar at the Amroha Police Cyber Security Internship Program 2026 (APCSIP-2026)" loading="lazy" />
+            </div>
+            <figcaption class="photo-caption">
+              <span class="photo-tag">APCSIP-2026</span>
+              <p>Amroha Police Cyber Security Internship Program 2026</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / CONTACT</span>
+          <h2 class="section-title">Let’s connect &amp; build stronger defenses</h2>
+          <p class="section-subtitle">
+            Interested in entry-level cyber security roles, internships, CTF collaborations, or security projects? Reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card card">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:niravpathar5@gmail.com" class="contact-value">niravpathar5@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" id="copy-email-btn" data-copy="niravpathar5@gmail.com" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon cyan" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/niravkumar-pathar-822a20222" target="_blank" rel="noopener noreferrer" class="contact-value">Niravkumar Pathar</a>
+                </div>
+                <a href="https://www.linkedin.com/in/niravkumar-pathar-822a20222" target="_blank" rel="noopener noreferrer" class="copy-btn">
+                  Open
+                </a>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/sudo-123" target="_blank" rel="noopener noreferrer" class="contact-value">sudo-123</a>
+                </div>
+                <a href="https://github.com/sudo-123" target="_blank" rel="noopener noreferrer" class="copy-btn">
+                  Open
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form card reveal" id="contact-form">
+            <h3 class="form-title">Send a Quick Message</h3>
+            <p class="form-note">Opens your email client pre-filled to <code>niravpathar5@gmail.com</code>.</p>
+
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Entry-level Cyber Security Opportunity" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Niravkumar, I came across your portfolio on LinkedIn..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <span>Compose Email</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p class="footer-copy">
+        © <span id="year">2026</span> <strong>Niravkumar Pathar</strong> · Cyber Security Portfolio
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/sudo-123" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/niravkumar-pathar-822a20222" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:niravpathar5@gmail.com">Email</a>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <span class="project-badge" id="modal-badge"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+      <h4 class="modal-subhead">Key Highlights</h4>
+      <ul class="modal-highlights" id="modal-highlights"></ul>
+      <h4 class="modal-subhead">Tech Stack</h4>
+      <ul class="stack-list" id="modal-stack"></ul>
+      <div class="modal-footer">
+        <a href="#" id="modal-repo-link" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Open on GitHub
+        </a>
+        <button type="button" class="btn btn-secondary" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
