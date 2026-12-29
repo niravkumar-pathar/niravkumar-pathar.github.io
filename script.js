@@ -182,7 +182,7 @@
     projects: () =>
       '1. CryptoShield-AI (Python) · 2. Library-Management-System (HTML/CSS/PHP/MySQL) · 3. novatech-premium (HTML/CSS/JS)',
     edu: () => 'Bsc.IT(HONS) Cyber Security — Parul University (2027)',
-    contact: () => `Email: ${PROFILE.email} | GitHub: sudo-123 | LinkedIn: niravkumar-pathar-822a20222`,
+    contact: () => `Email: ${PROFILE.email} | GitHub: Niravkumar Pathar | LinkedIn: Niravkumar Pathar`,
     github: () => `Opening profile link: ${PROFILE.github}`,
     linkedin: () => `Opening profile link: ${PROFILE.linkedin}`,
   };
